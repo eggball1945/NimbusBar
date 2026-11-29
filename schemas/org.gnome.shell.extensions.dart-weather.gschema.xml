@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.dart-weather" path="/org/gnome/shell/extensions/dart-weather/">
+    <key name="default-city" type="s">
+      <default>'auto'</default>
+      <summary>Lokasi Default</summary>
+      <description>Gunakan 'auto' untuk deteksi lokasi otomatis, atau masukkan nama kota (contoh: Karawang, Depok).</description>
+    </key>
+    <key name="refresh-interval" type="i">
+      <range min="30" max="600"/>
+      <default>60</default>
+      <summary>Interval Pembaruan (detik)</summary>
+      <description>Jeda sinkronisasi otomatis data cuaca live dalam detik.</description>
+    </key>
+    <key name="panel-position" type="s">
+      <choices>
+        <choice value="left"/>
+        <choice value="center"/>
+        <choice value="right"/>
+      </choices>
+      <default>'right'</default>
+      <summary>Posisi di Top Bar</summary>
+      <description>Menentukan letak indikator cuaca pada GNOME Top Bar.</description>
+    </key>
+    <key name="show-city-in-panel" type="b">
+      <default>true</default>
+      <summary>Tampilkan Nama Kota di Top Bar</summary>
+      <description>Menampilkan nama kota di samping ikon dan suhu pada Top Bar.</description>
+    </key>
+    <key name="visual-style" type="s">
+      <choices>
+        <choice value="glass"/>
+        <choice value="glass-dark"/>
+        <choice value="openbar"/>
+        <choice value="solid"/>
+      </choices>
+      <default>'glass'</default>
+      <summary>Gaya Tampilan Kartu</summary>
+      <description>Pilih Glass Terang, Glass Gelap, Terhubung ke Open Bar, atau Putih Solid.</description>
+    </key>
+    <key name="glass-opacity" type="i">
+      <range min="45" max="96"/>
+      <default>82</default>
+      <summary>Opasitas Glass (%)</summary>
+      <description>Tingkat transparansi kartu saat memakai mode Glass.</description>
+    </key>
+  </schema>
+</schemalist>

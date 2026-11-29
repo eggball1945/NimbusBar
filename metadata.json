@@ -1,0 +1,8 @@
+{
+  "uuid": "dart-weather@lawliet.local",
+  "name": "Dart Weather",
+  "description": "Cuaca, jam, kelembapan, dan angin di GNOME Top Bar dengan binary Dart native, mode Glass, dan Open Bar.",
+  "settings-schema": "org.gnome.shell.extensions.dart-weather",
+  "shell-version": ["45", "46", "47", "48"],
+  "version": 2
+}
